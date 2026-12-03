@@ -45,6 +45,8 @@ Uses AssemblyAI to process uploaded media and identify spoken words.
 
 ### Automatic Subtitle Generation
 Converts recognized speech into subtitle segments with timestamps.
+<img width="2541" height="1447" alt="image" src="https://github.com/user-attachments/assets/1d36afbe-e1f8-4e71-a463-c7f066cd9d02" />
+
 
 ### Multilingual Translation
 Uses Google Gemini AI to translate subtitle text into the selected target language.
