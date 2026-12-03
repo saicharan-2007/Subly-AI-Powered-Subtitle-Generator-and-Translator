@@ -11,7 +11,7 @@ Subly is a local Node.js/Express subtitle studio with Supabase email/password au
 5. Enable RLS on the table and keep policies that allow authenticated users to SELECT and INSERT only rows where `auth.uid() = user_id`.
 6. In Supabase Data API settings, expose the `public` schema and the `subtitle_history` table. Do not disable RLS or expose a service-role key.
 7. In the VS Code terminal run `npm.cmd install`, then `npm.cmd start`.
-8. Open http://localhost:3000.
+8. Open [http://localhost:3000.](https://subly-ai.onrender.com/)
 
 ## Testing history saving
 
